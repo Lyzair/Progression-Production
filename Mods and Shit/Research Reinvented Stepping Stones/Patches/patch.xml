@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+<!--
+	Research Reinvented: Stepping Stones (RR:SS) adds its own RR_ElectricityBasics research
+	project and moves vanilla Electricity to X=5.00,Y=3.00, opening up the vanilla Electricity
+	slot (X=4.00,Y=3.00) - which RR_ElectricityBasics does not occupy, but Ferny_ElectricSmelter
+	does, placed there to sit next to vanilla Electricity. With RR:SS active this now collides
+	with RR_ElectricityBasics's own position in that same cell. Move Ferny_ElectricSmelter to
+	an open cell below the electricity column.
+-->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="Ferny_ElectricSmelter"]/researchViewX</xpath>
+		<value>
+			<researchViewX>6.00</researchViewX>
+		</value>
+	</Operation>
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="Ferny_ElectricSmelter"]/researchViewY</xpath>
+		<value>
+			<researchViewY>1.50</researchViewY>
+		</value>
+	</Operation>
+
+</Patch>
