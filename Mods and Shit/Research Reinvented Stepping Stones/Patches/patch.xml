@@ -7,20 +7,26 @@
 	slot (X=4.00,Y=3.00) - which RR_ElectricityBasics does not occupy, but Ferny_ElectricSmelter
 	does, placed there to sit next to vanilla Electricity. With RR:SS active this now collides
 	with RR_ElectricityBasics's own position in that same cell. Move Ferny_ElectricSmelter to
-	an open cell below the electricity column.
+	an open cell in the electricity column.
+
+	NOTE: an earlier version of this patch moved it to X=6.00,Y=1.50, which live-testing found
+	collides with RR:SS's own WatermillGenerator (RR:SS repositions that vanilla def to the
+	exact same cell - see Patches_ResearchProjectDefs_Positions.xml upstream). X=7.00,Y=1.00
+	was checked against RR:SS's full position-patch list and this repo's own defs and confirmed
+	free before use.
 -->
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="Ferny_ElectricSmelter"]/researchViewX</xpath>
 		<value>
-			<researchViewX>6.00</researchViewX>
+			<researchViewX>7.00</researchViewX>
 		</value>
 	</Operation>
 
 	<Operation Class="PatchOperationReplace">
 		<xpath>Defs/ResearchProjectDef[defName="Ferny_ElectricSmelter"]/researchViewY</xpath>
 		<value>
-			<researchViewY>1.50</researchViewY>
+			<researchViewY>1.00</researchViewY>
 		</value>
 	</Operation>
 
