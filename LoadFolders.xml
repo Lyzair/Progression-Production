@@ -15,5 +15,6 @@
     <li IfModActiveAll="cixwow.helixiengasproduction,vanillaexpanded.helixiengas,vanillaexpanded.vfeproduction">Mods and Shit/Helixien Gas Production</li>
     <li IfModActive="natsuki.manipulatorbeam">Mods and Shit/Manipulator Beam Emitter</li>
     <li IfModActiveAll="natsuki.manipulatorbeam,ferny.progressionstorage">Mods and Shit/Manipulator Beam Emitter - Progression Storage</li>
+    <li IfModActive="PeteTimesSix.ResearchReinvented.SteppingStones">Mods and Shit/Research Reinvented Stepping Stones</li>
   </v1.5>
 </loadFolders>
